@@ -1,5 +1,5 @@
 import type React from "react";
-import { Globe, Linkedin, Mail, Users as UsersFallback, Megaphone } from "lucide-react";
+import { Globe, Linkedin, Mail, Users as UsersFallback, Megaphone, Tent } from "lucide-react";
 import {
     SiYoutube,
     SiInstagram,
@@ -34,6 +34,10 @@ import {
     SiDeviantart,
     SiImdb,
     SiLetterboxd,
+    SiBereal,
+    SiRottentomatoes,
+    SiChessdotcom,
+    SiBackstage,
 } from "react-icons/si";
 
 export const ICON_MAP: Record<string, React.ReactNode> = {
@@ -72,9 +76,14 @@ export const ICON_MAP: Record<string, React.ReactNode> = {
     deviantart: <SiDeviantart className="w-5 h-5" />,
     imdb: <SiImdb className="w-5 h-5" />,
     letterboxd: <SiLetterboxd className="w-5 h-5" />,
+    bereal: <SiBereal className="w-5 h-5" />,
+    rottentomatoes: <SiRottentomatoes className="w-5 h-5" />,
+    chess: <SiChessdotcom className="w-5 h-5" />,
+    backstage: <SiBackstage className="w-5 h-5" />,
     // Not (yet) part of the Simple Icons set - use a tasteful generic fallback.
     truthsocial: <Megaphone className="w-5 h-5" />,
     locals: <UsersFallback className="w-5 h-5" />,
+    couchsurfing: <Tent className="w-5 h-5" />,
     mail: <Mail className="w-5 h-5" />,
 };
 
@@ -116,5 +125,10 @@ export function getIconForUrl(url: string): string {
     if (url.includes("deviantart.com")) return "deviantart";
     if (url.includes("imdb.com")) return "imdb";
     if (url.includes("letterboxd.com")) return "letterboxd";
+    if (url.includes("couchsurfing.com")) return "couchsurfing";
+    if (url.includes("bere.al")) return "bereal";
+    if (url.includes("rottentomatoes.com")) return "rottentomatoes";
+    if (url.includes("chess.com")) return "chess";
+    if (url.includes("backstage.com")) return "backstage";
     return "globe";
 }

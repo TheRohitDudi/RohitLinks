@@ -5,7 +5,7 @@ export const SITE_BASE_URL = "https://links.rohitdudi.com";
 
 const SITE_TITLE = "Rohit Dudi (@TheRohitDudi) - All My Links";
 const SITE_DESCRIPTION =
-    "Connect with Rohit Dudi — Climate Activist, Data Scientist & YouTuber. All my links: YouTube, Instagram, X, LinkedIn, GitHub & 30+ more.";
+    "Connect with Rohit Dudi — Climate Activist, Data Scientist & YouTuber. All my links: YouTube, Instagram, X, LinkedIn, GitHub & 35+ more.";
 
 export function generateMetadata(overrides?: Partial<Metadata>): Metadata {
     const baseUrl = SITE_BASE_URL;
