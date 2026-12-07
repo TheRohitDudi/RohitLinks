@@ -7,11 +7,19 @@ const STORAGE_KEYS = {
   THEME: "linktree_theme",
 }
 
+function withoutLinkedIn(links: PersonalLink[]): PersonalLink[] {
+  return links.filter(
+    (link) =>
+      link.title.trim().toLowerCase() !== "linkedin" &&
+      !link.url.toLowerCase().includes("linkedin.com"),
+  )
+}
+
 export function getLinks(): PersonalLink[] {
   if (typeof window === "undefined") return DEFAULT_LINKS
   try {
     const stored = localStorage.getItem(STORAGE_KEYS.LINKS)
-    return stored ? JSON.parse(stored) : DEFAULT_LINKS
+    return withoutLinkedIn(stored ? JSON.parse(stored) : DEFAULT_LINKS)
   } catch {
     return DEFAULT_LINKS
   }
@@ -20,11 +28,12 @@ export function getLinks(): PersonalLink[] {
 export function saveLinks(links: PersonalLink[]): void {
   if (typeof window === "undefined") return
   try {
-    localStorage.setItem(STORAGE_KEYS.LINKS, JSON.stringify(links))
+    const filteredLinks = withoutLinkedIn(links)
+    localStorage.setItem(STORAGE_KEYS.LINKS, JSON.stringify(filteredLinks))
     window.dispatchEvent(
       new StorageEvent("storage", {
         key: STORAGE_KEYS.LINKS,
-        newValue: JSON.stringify(links),
+        newValue: JSON.stringify(filteredLinks),
       }),
     )
   } catch (error) {
