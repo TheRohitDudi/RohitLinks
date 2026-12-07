@@ -38,6 +38,15 @@ export const DEFAULT_LINKS: PersonalLink[] = [
         description: "Climate Activist · Data Scientist · YouTuber",
     },
     {
+        id: "7",
+        title: "LinkedIn",
+        url: "https://www.linkedin.com/in/therohitdudi/",
+        icon: "linkedin",
+        visible: true,
+        order: 6,
+        category: LINK_CATEGORIES.PROFESSIONAL_CREATIVE,
+    },
+    {
         id: "15",
         title: "Spotify Show",
         url: "https://open.spotify.com/show/5dYpLediGaquOoXGxh2Ttj",
@@ -83,6 +92,7 @@ export const DEFAULT_LINKS: PersonalLink[] = [
         order: 5,
         category: LINK_CATEGORIES.PROFESSIONAL_CREATIVE,
     },
+    
     {
         id: "8",
         title: "Tumblr",
@@ -138,6 +148,7 @@ export const DEFAULT_LINKS: PersonalLink[] = [
         order: 13,
         category: LINK_CATEGORIES.WATCH_LISTEN,
     },
+    
     {
         id: "16",
         title: "WhatsApp Channel",
@@ -183,6 +194,7 @@ export const DEFAULT_LINKS: PersonalLink[] = [
         order: 19,
         category: LINK_CATEGORIES.CONNECT_CHAT,
     },
+    
     {
         id: "22",
         title: "Mastodon",
