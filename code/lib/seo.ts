@@ -5,7 +5,7 @@ export const SITE_BASE_URL = "https://links.rohitdudi.com";
 
 const SITE_TITLE = "Rohit Dudi (@TheRohitDudi) - All My Links";
 const SITE_DESCRIPTION =
-    "Connect with Rohit Dudi — YouTuber and creator. Find my official social, creative and professional profiles in one place.";
+    "Connect with Rohit Dudi — Climate Activist, Data Scientist & YouTuber. All my links: YouTube, Instagram, X, LinkedIn, GitHub & 35+ more.";
 
 export function generateMetadata(overrides?: Partial<Metadata>): Metadata {
     const baseUrl = SITE_BASE_URL;
@@ -70,6 +70,8 @@ export function generateMetadata(overrides?: Partial<Metadata>): Metadata {
             "personal links",
             "social media links",
             "link aggregator",
+            "Climate Activist",
+            "Data Scientist",
             "YouTuber",
             ...DEFAULT_LINKS.map((link) => link.title),
         ],
@@ -120,7 +122,7 @@ export function generateJSONLD() {
                 email: `mailto:${CONTACT_EMAIL}`,
                 jobTitle: "Data Scientist, Full-Stack Engineer & Content Creator",
                 description:
-                    "YouTuber and content creator. Connect with Rohit Dudi across his official platforms.",
+                    "Climate Activist, Data Scientist and YouTuber. Connect with Rohit Dudi across all platforms.",
             },
             {
                 "@type": "WebSite",
